@@ -1,0 +1,24 @@
+[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01HBdsDxe: loading Boot0001 "UEFI QEMU HARDDISK QM00001 " from PciRoot(0x0)/Pci(0x1F,0x2)/Sata(0x0,0xFFFF,0x0)
+BdsDxe: starting Boot0001 "UEFI QEMU HARDDISK QM00001 " from PciRoot(0x0)/Pci(0x1F,0x2)/Sata(0x0,0xFFFF,0x0)
+[boot] efi_entry
+[boot] loading kernel.elf
+[boot] validating ELF
+[boot] copying PT_LOAD to physical addresses
+[OK] Bootload[boot] ExitBootServices
+[boot] jumping to kernel
+[kernel] hello
+[kernel] gdt+tss ok
+[kernel] idt ok
+[kernel] mm.ptr=0x000000000dd85018 len=6144 desc_size=48
+[kernel] free frames: 52529 of 65143
+[kernel] alloc frame @ 0x0000000000100000
+[kernel] frame freed; free: 52529
+[kernel] paging active; cr3=0x0000000000100000
+[kernel] lapic ok
+[kernel] physmap ok: map+physmap views coherent
+[kernel] cap root + 3 descendants created
+[kernel] global revoke ok; root intact
+[exp] id=f_ustack
+[exp] enter A
+[kernel] domain abort (ring-3 fault)
+[kernel] ring-3 fault; halting

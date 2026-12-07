@@ -9,3 +9,7 @@
 **/*.swp
 **/*.swo
 .DS_Store
+img/
+resumo.txt
+logs/*.qemu
+logs/*.dbg

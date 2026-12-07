@@ -136,6 +136,9 @@ pub unsafe fn start(bootinfo: *const BootInfo) -> ! {
     // Smoke test ring 3 multi-dominio: dominios com CR3+CSpace
     // proprios, cap_grant entre dominios, PCT (domain_call/reply),
     // visible cross-CSpace revocation sincrona.
+    #[cfg(feature = "exp")]
+    crate::exp::run();
+    #[cfg(not(feature = "exp"))]
     demo_userland();
 }
 

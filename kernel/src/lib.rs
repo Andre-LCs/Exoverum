@@ -22,6 +22,8 @@ pub mod kmain;
 // mm::map_kernel_page e Perm::Mmio).
 #[cfg(target_os = "none")]
 pub mod fb;
+#[cfg(all(target_os = "none", feature = "exp"))]
+pub mod exp;
 
 // `mm` e target-agnostico (logica pura; so manipula bytes); host-testavel.
 pub mod mm;
