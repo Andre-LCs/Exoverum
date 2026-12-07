@@ -1,0 +1,22 @@
+[boot] efi_entry
+[boot] loading kernel.elf
+[boot] validating ELF
+[boot] copying PT_LOAD to physical addresses
+[OK] Bootload[boot] ExitBootServices
+[boot] jumping to kernel
+[kernel] hello
+[kernel] gdt+tss ok
+[kernel] idt ok
+[kernel] mm.ptr=0x000000000dd87018 len=6144 desc_size=48
+[kernel] free frames: 52531 of 65143
+[kernel] alloc frame @ 0x0000000000100000
+[kernel] frame freed; free: 52531
+[kernel] paging active; cr3=0x0000000000100000
+[kernel] lapic ok
+[kernel] physmap ok: map+physmap views coherent
+[kernel] cap root + 3 descendants created
+[kernel] global revoke ok; root intact
+[exp] id=f_null
+[exp] enter A
+[kernel] domain abort (ring-3 fault)
+[kernel] ring-3 fault; halting

@@ -1,0 +1,4 @@
+[boot] efi_entry
+[boot] loading kernel.elf
+[boot] validating ELF
+[boot] error: invalid ELF or hash mismatch

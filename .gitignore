@@ -9,3 +9,5 @@
 **/*.swp
 **/*.swo
 .DS_Store
+# Saidas dos experimentos (logs, imagens, trace do QEMU)
+/experiments/out/

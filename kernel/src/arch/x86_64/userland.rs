@@ -255,6 +255,8 @@ extern "sysv64" fn syscall_dispatch(ctx: *mut UserContext) {
             unsafe { (*ctx).rax = 0 };
         }
         1 => {
+            #[cfg(feature = "exp")]
+            crate::exp::on_exit();
             // [bare metal] pipeline completo: ring 3 -> kernel -> halt.
             // 5 linhas na tela + "Ns" = boot 100% validado em hardware.
             crate::fb::mark_halt();

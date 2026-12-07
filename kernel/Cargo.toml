@@ -16,6 +16,10 @@ test = false
 bench = false
 doctest = false
 
+[features]
+# Harness de experimentos (nao faz parte do kernel; nao altera syscalls).
+exp = []
+
 [dependencies]
 bootinfo = { path = "../crates/bootinfo" }
 
