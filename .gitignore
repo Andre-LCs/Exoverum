@@ -9,7 +9,5 @@
 **/*.swp
 **/*.swo
 .DS_Store
-img/
-resumo.txt
-logs/*.qemu
-logs/*.dbg
+# Saidas dos experimentos (logs, imagens, trace do QEMU)
+/experiments/out/

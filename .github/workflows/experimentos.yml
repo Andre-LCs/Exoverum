@@ -1,0 +1,48 @@
+name: experimentos
+
+# Reproduz os 41 experimentos de isolamento no QEMU (emulacao por software, sem KVM)
+# e compara com os logs de referencia em experiments/reference.
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  isolamento:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Dependencias do sistema
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lld qemu-system-x86 ovmf dosfstools mtools
+
+      - name: Rust
+        run: |
+          rustup toolchain install stable --profile minimal --component rust-src
+          rustup default stable
+
+      - name: Testes unitarios no host
+        run: cargo test-host
+
+      - name: Experimentos de isolamento
+        run: experiments/run_all.sh
+
+      - name: Integridade da cadeia de boot
+        run: |
+          experiments/run_tamper.sh
+          experiments/run_wx.sh
+          experiments/compare.sh t_ctrl t_flip t_trunc t_wx2
+
+      - name: Guardar logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: logs-experimentos
+          path: |
+            experiments/out/ambiente.txt
+            experiments/out/logs/*.serial
+          if-no-files-found: ignore

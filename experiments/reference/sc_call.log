@@ -1,0 +1,78 @@
+[boot] efi_entry
+[boot] loading kernel.elf
+[boot] validating ELF
+[boot] copying PT_LOAD to physical addresses
+[OK] Bootload[boot] ExitBootServices
+[boot] jumping to kernel
+[kernel] hello
+[kernel] gdt+tss ok
+[kernel] idt ok
+[kernel] mm.ptr=0x000000000dd92018 len=6240 desc_size=48
+[kernel] free frames: 52542 of 65143
+[kernel] alloc frame @ 0x0000000000100000
+[kernel] frame freed; free: 52542
+[kernel] paging active; cr3=0x0000000000100000
+[kernel] lapic ok
+[kernel] physmap ok: map+physmap views coherent
+[kernel] cap root + 3 descendants created
+[kernel] global revoke ok; root intact
+[exp] id=sc_call
+[exp] frames_before 52531
+[exp] frames_after 52496
+[exp] enter M
+[kernel] pct_call ok
+[kernel] pct_reply ok
+[kernel] pct_call ok
+[kernel] pct_call err
+[kernel] pct_reply ok
+[kernel] pct_call ok
+[kernel] pct_reply ok
+[kernel] pct_call ok
+[kernel] pct_reply ok
+[kernel] pct_call ok
+[kernel] pct_call err
+[kernel] pct_reply ok
+[kernel] pct_call ok
+[kernel] pct_reply ok
+[exp] exit reached
+[exp] r0 0x0000000000000053
+[exp] r1 0xffffffffffffffff
+[exp] r2 0x0000000000000000
+[exp] r3 0x0000000000000053
+[exp] r4 0xffffffffffffffff
+[exp] r5 0x0000000000000000
+[exp] r6 0x00000000003608ee
+[exp] r7 0x00000000e0e0e0e0
+[exp] r8 0x0000000000000000
+[exp] r9 0x0000000000000000
+[exp] r10 0x0000000000000000
+[exp] r11 0x0000000000000000
+[exp] r12 0x0000000000000000
+[exp] r13 0x0000000000000000
+[exp] r14 0x0000000000000000
+[exp] r15 0x0000000000000000
+[exp] r16 0x0000000000000000
+[exp] r17 0x0000000000000000
+[exp] r18 0x0000000000000000
+[exp] r19 0x0000000000000000
+[exp] r20 0x0000000000000000
+[exp] r21 0x0000000000000000
+[exp] r22 0x0000000000000000
+[exp] r23 0x0000000000000000
+[exp] r24 0x0000000000000000
+[exp] r25 0x0000000000000000
+[exp] r26 0x0000000000000000
+[exp] r27 0x0000000000000000
+[exp] r28 0x0000000000000000
+[exp] r29 0x0000000000000000
+[exp] r30 0x0000000000000000
+[exp] r31 0x0000000000000000
+[exp] r32 0x0000000000000000
+[exp] r33 0x0000000000000000
+[exp] r34 0x0000000000000000
+[exp] r35 0x0000000000000000
+[exp] r36 0x0000000000000000
+[exp] r37 0x0000000000000000
+[exp] r38 0x0000000000000000
+[exp] r39 0x0000000000000000
+[kernel] ring 3 exit; halting
